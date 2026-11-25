@@ -1,0 +1,1364 @@
+{
+  "version": "2.3",
+  "exportedAt": "2026-11-25T23:03:29.290Z",
+  "box1Data": "RIPHU0002611180570",
+  "box2Data": "1",
+  "graph": {
+    "activeCanvasId": "canvas_hqsb2w",
+    "canvases": [
+      {
+        "id": "canvas_main",
+        "name": "Canvas 1"
+      },
+      {
+        "id": "canvas_jnkmsa",
+        "name": "Canvas 2"
+      },
+      {
+        "id": "canvas_hqsb2w",
+        "name": "Canvas 3"
+      }
+    ],
+    "dictionary": [],
+    "edges": [
+      {
+        "id": "node_g3n532l",
+        "source": "node_ptvu9x1",
+        "sourcePort": "out",
+        "target": "node_yrqt2gu",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_xda27li",
+        "source": "node_7h8vc0b",
+        "sourcePort": "out",
+        "target": "node_sez6cge",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_c17bt87",
+        "source": "node_2nceiaw",
+        "sourcePort": "out",
+        "target": "node_pee1zq7",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_lbjvpxl",
+        "source": "node_0usd05c",
+        "sourcePort": "out",
+        "target": "node_6v0m6u7",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_hzvjlf4",
+        "source": "node_6v0m6u7",
+        "sourcePort": "out",
+        "target": "node_yo09krn",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_603eiht",
+        "source": "node_wkutrnc",
+        "sourcePort": "out",
+        "target": "node_xsfmcmb",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_4geco7l",
+        "source": "node_xsfmcmb",
+        "sourcePort": "out",
+        "target": "node_ils6rat",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_l38krab",
+        "source": "node_efgtq16",
+        "sourcePort": "out",
+        "target": "node_z29o391",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_m8hplr3",
+        "source": "node_z29o391",
+        "sourcePort": "out",
+        "target": "node_6tlovjy",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_d1riy45",
+        "source": "node_do7giv0",
+        "sourcePort": "out",
+        "target": "node_j0epce3",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_vl2xyck",
+        "source": "node_fm8l1bx",
+        "sourcePort": "out",
+        "target": "node_do7giv0",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_mvs7h1c",
+        "source": "node_p8z3q23",
+        "sourcePort": "out",
+        "target": "node_37u5t6r",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_7j32w4j",
+        "source": "node_37u5t6r",
+        "sourcePort": "out",
+        "target": "node_hn60hr1",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_y1m5pn9",
+        "source": "node_hn60hr1",
+        "sourcePort": "out",
+        "target": "node_3vch8hx",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_ataq7gt",
+        "source": "node_pumxqmw",
+        "sourcePort": "out",
+        "target": "node_110da9d",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_gifto6n",
+        "source": "node_110da9d",
+        "sourcePort": "false",
+        "target": "node_wkutrnc",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_jpr2fv5",
+        "source": "node_3tvibpz",
+        "sourcePort": "out",
+        "target": "node_indmd4h",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_7bvf87c",
+        "source": "node_97hapq6",
+        "sourcePort": "out",
+        "target": "node_lrfl9lw",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_fdqwuwb",
+        "source": "node_lrfl9lw",
+        "sourcePort": "out",
+        "target": "node_3h0np7w",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_qirxrgn",
+        "source": "node_110da9d",
+        "sourcePort": "true",
+        "target": "node_ihwr2jk",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_fuu79fc",
+        "source": "node_9kkcxqe",
+        "sourcePort": "out",
+        "target": "node_l0zjmfo",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_hdcjbr3",
+        "source": "node_l7jbux0",
+        "sourcePort": "out",
+        "target": "node_jr5namk",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_r6x6xiq",
+        "source": "node_jr5namk",
+        "sourcePort": "true",
+        "target": "node_efgtq16",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_tu81rw8",
+        "source": "node_jr5namk",
+        "sourcePort": "false",
+        "target": "node_t3pfqyn",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_l31i7y5",
+        "source": "node_t3pfqyn",
+        "sourcePort": "true",
+        "target": "node_do7giv0",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_mzqo0r6",
+        "source": "node_t3pfqyn",
+        "sourcePort": "false",
+        "target": "node_5mxlqf0",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_gx4rwpi",
+        "source": "node_5mxlqf0",
+        "sourcePort": "out",
+        "target": "node_8lfsg9z",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_vvmp7bc",
+        "source": "node_8lfsg9z",
+        "sourcePort": "out",
+        "target": "node_4j55x06",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_b5hd4zq",
+        "source": "node_6tlovjy",
+        "sourcePort": "out",
+        "target": "node_fm8l1bx",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_y0weh3o",
+        "source": "node_j0epce3",
+        "sourcePort": "out",
+        "target": "node_r8n0y3a",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_gfua6ix",
+        "source": "node_r8n0y3a",
+        "sourcePort": "out",
+        "target": "node_zjpi9ro",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_q3r5fuv",
+        "source": "node_4j55x06",
+        "sourcePort": "out",
+        "target": "node_u6xlpxu",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_6sy52yl",
+        "source": "node_ptr8hos",
+        "sourcePort": "true",
+        "target": "node_gppbyqa",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_dn0t4dj",
+        "source": "node_u6xlpxu",
+        "sourcePort": "false",
+        "target": "node_b1sy39y",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_4dlj2kn",
+        "source": "node_b1sy39y",
+        "sourcePort": "false",
+        "target": "node_bavgrjc",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_a0u8v2d",
+        "source": "node_bavgrjc",
+        "sourcePort": "false",
+        "target": "node_ptr8hos",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_rxqkj7v",
+        "source": "node_1ao51zc",
+        "sourcePort": "out",
+        "target": "node_zvi0ywv",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_k9mivz0",
+        "source": "node_gppbyqa",
+        "sourcePort": "out",
+        "target": "node_9poz674",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_co2wdgx",
+        "source": "node_9poz674",
+        "sourcePort": "out",
+        "target": "node_pzmraz1",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_n5ojy8b",
+        "source": "node_ils6rat",
+        "sourcePort": "out",
+        "target": "node_gw98od9",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_vpg0ikr",
+        "source": "node_gw98od9",
+        "sourcePort": "out",
+        "target": "node_g9rxjxk",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_tqh5lpg",
+        "source": "node_zq7lea4",
+        "sourcePort": "out",
+        "target": "node_gppbyqa",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_74docq0",
+        "source": "node_ihwr2jk",
+        "sourcePort": "out",
+        "target": "node_8rokfbt",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_qbro2dr",
+        "source": "node_8rokfbt",
+        "sourcePort": "loop",
+        "target": "node_wkcmf5v",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_imwit9l",
+        "source": "node_8rokfbt",
+        "sourcePort": "done",
+        "target": "node_wkutrnc",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_xoguwqo",
+        "source": "node_dygtzj5",
+        "sourcePort": "loop",
+        "target": "node_h92bee1",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_w6yw7l1",
+        "source": "node_dygtzj5",
+        "sourcePort": "done",
+        "target": "node_ihwr2jk",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_fmd0e3z",
+        "source": "node_yo09krn",
+        "sourcePort": "out",
+        "target": "node_dygtzj5",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_8jjj7is",
+        "source": "node_3occzui",
+        "sourcePort": "out",
+        "target": "node_6bctzp5",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_rqxc9jv",
+        "source": "node_pee1zq7",
+        "sourcePort": "out",
+        "target": "node_nk1ty4u",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_tqirajb",
+        "source": "node_nk1ty4u",
+        "sourcePort": "out",
+        "target": "node_mht6etx",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_7v8louc",
+        "source": "node_yt4km1q",
+        "sourcePort": "out",
+        "target": "node_3tvibpz",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_jjihtwu",
+        "source": "node_indmd4h",
+        "sourcePort": "out",
+        "target": "node_xuryd81",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_yrmiind",
+        "source": "node_xuryd81",
+        "sourcePort": "out",
+        "target": "node_3occzui",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_cbkrb8v",
+        "source": "node_u6xlpxu",
+        "sourcePort": "true",
+        "target": "node_3tvibpz",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_18wool2",
+        "source": "node_b1sy39y",
+        "sourcePort": "true",
+        "target": "node_3tvibpz",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_4k9v8a2",
+        "source": "node_bavgrjc",
+        "sourcePort": "true",
+        "target": "node_3tvibpz",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_pj7gbw9",
+        "source": "node_e4p7t5l",
+        "sourcePort": "true",
+        "target": "node_gppbyqa",
+        "targetPort": "in"
+      },
+      {
+        "id": "node_8n0b05c",
+        "source": "node_6bctzp5",
+        "sourcePort": "out",
+        "target": "node_e4p7t5l",
+        "targetPort": "in"
+      }
+    ],
+    "nodes": [
+      {
+        "canvasId": "canvas_main",
+        "id": "node_9kkcxqe",
+        "subtype": "url",
+        "type": "trigger",
+        "val": "https://wms.ssc.shopee.ph/v2/returninbound/qc",
+        "x": 60,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_l0zjmfo",
+        "locateBy": "selector",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > section:nth-of-type(1) > form > div:nth-of-type(1) > div > div:nth-of-type(1) > input",
+        "type": "click",
+        "x": 373,
+        "y": 10,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_ptvu9x1",
+        "mode": "text_contains",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > section:nth-of-type(1) > form > div:nth-of-type(1) > div > div:nth-of-type(1) > input",
+        "type": "listener",
+        "val": "",
+        "x": 60,
+        "y": 249
+      },
+      {
+        "attr": "text",
+        "canvasId": "canvas_main",
+        "dest": "box1",
+        "filename": "extracted.txt",
+        "id": "node_yrqt2gu",
+        "mode": "immediate",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > section:nth-of-type(1) > form > div:nth-of-type(1) > div > div:nth-of-type(1) > input",
+        "type": "extract",
+        "waitFor": "",
+        "x": 370,
+        "y": 307
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_7h8vc0b",
+        "mode": "text_contains",
+        "selector": "#rms-qc-input-skuID > input",
+        "type": "listener",
+        "val": "",
+        "x": 60,
+        "y": 472
+      },
+      {
+        "attr": "text",
+        "canvasId": "canvas_main",
+        "dest": "box2",
+        "filename": "extracted.txt",
+        "id": "node_sez6cge",
+        "mode": "immediate",
+        "selector": "#rms-qc-input-skuID > input",
+        "type": "extract",
+        "waitFor": "",
+        "x": 370,
+        "y": 568
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_2nceiaw",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+Z",
+        "x": 60,
+        "y": 695
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_pee1zq7",
+        "locateBy": "selector",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div:nth-of-type(1) > section > form > div:nth-of-type(12) > div > button",
+        "type": "click",
+        "x": 370,
+        "y": 829,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_nk1ty4u",
+        "mode": "delay",
+        "ms": 200,
+        "type": "wait",
+        "x": 680,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "coordRefAriaLabel": "",
+        "coordRefDPR": 0.75,
+        "coordRefH": 32,
+        "coordRefScrollX": 0,
+        "coordRefScrollY": 0,
+        "coordRefScrolls": [
+          {
+            "left": 0,
+            "path": [
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "top": 0
+          },
+          {
+            "left": 0,
+            "path": [
+              5,
+              0
+            ],
+            "top": 0
+          }
+        ],
+        "coordRefTag": "button",
+        "coordRefText": "Complete",
+        "coordRefVH": 1330,
+        "coordRefVW": 2560,
+        "coordRefW": 95,
+        "coordX": 2445,
+        "coordY": 106,
+        "forceDisabled": false,
+        "id": "node_mht6etx",
+        "locateBy": "coord",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > section:nth-of-type(1) > form > div:nth-of-type(1) > div > div:nth-of-type(3) > button",
+        "type": "click",
+        "x": 1212,
+        "y": 79,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "id": "node_0usd05c",
+        "subtype": "url",
+        "type": "trigger",
+        "val": "https://wms.ssc.shopee.ph/v2/returninbound/judgement?id",
+        "x": 60,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "clearBeforeType": true,
+        "id": "node_yo09krn",
+        "locateBy": "selector",
+        "selector": "#rms-judging-input-skuID > input",
+        "source": "box2",
+        "submitAfterType": true,
+        "type": "type",
+        "x": 680,
+        "y": 60,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "input",
+        "zoneX1": 473,
+        "zoneX2": 725,
+        "zoneY1": 164,
+        "zoneY2": 223
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "id": "node_6v0m6u7",
+        "mode": "delay",
+        "ms": 500,
+        "selector": "#rms-judging-input-skuID > input",
+        "type": "wait",
+        "x": 370,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_ihwr2jk",
+        "locateBy": "view",
+        "type": "click",
+        "viewMatchMode": "equals",
+        "viewText": "Submit",
+        "x": 1272,
+        "y": 746,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "button",
+        "zoneX1": 462,
+        "zoneX2": 562,
+        "zoneY1": 1070,
+        "zoneY2": 1187
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "clickType": "single",
+        "coordRefAriaLabel": "",
+        "coordRefDPR": 0.75,
+        "coordRefH": 1331,
+        "coordRefScrollX": 0,
+        "coordRefScrollY": 0,
+        "coordRefScrolls": [],
+        "coordRefTag": "div",
+        "coordRefText": "Notice   \n                All Item Judged，confirm complete？\n",
+        "coordRefVH": 1330,
+        "coordRefVW": 2560,
+        "coordRefW": 2560,
+        "coordX": 2457,
+        "coordY": 95,
+        "forceDisabled": false,
+        "id": "node_wkutrnc",
+        "locateBy": "coord",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > button",
+        "type": "click",
+        "x": 1920,
+        "y": 211,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "id": "node_xsfmcmb",
+        "mode": "element",
+        "ms": 500,
+        "selector": "div:nth-of-type(10) > div:nth-of-type(1) > div > div:nth-of-type(3)",
+        "type": "wait",
+        "x": 2230,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "clickType": "single",
+        "coordRefAriaLabel": "",
+        "coordRefDPR": 0.75,
+        "coordRefH": 32,
+        "coordRefScrollX": 0,
+        "coordRefScrollY": 0,
+        "coordRefScrolls": [],
+        "coordRefTag": "button",
+        "coordRefText": "Confirm",
+        "coordRefVH": 1330,
+        "coordRefVW": 2560,
+        "coordRefW": 85,
+        "coordX": 1400,
+        "coordY": 716,
+        "forceDisabled": false,
+        "id": "node_ils6rat",
+        "locateBy": "coord",
+        "selector": "div:nth-of-type(9) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > button:nth-of-type(2)",
+        "type": "click",
+        "x": 2540,
+        "y": 60,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_l7jbux0",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+A",
+        "x": 60,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clearBeforeType": true,
+        "id": "node_efgtq16",
+        "locateBy": "selector",
+        "selector": "#rms-receiving-input-asnID > input",
+        "source": "box1",
+        "submitAfterType": true,
+        "type": "type",
+        "x": 370,
+        "y": 60,
+        "zoneTargetType": "input"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clearBeforeType": true,
+        "id": "node_6tlovjy",
+        "locateBy": "selector",
+        "selector": "#rms-receiving-input-skuID > input",
+        "source": "box2",
+        "submitAfterType": true,
+        "type": "type",
+        "x": 990,
+        "y": 60,
+        "zoneTargetType": "input"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_z29o391",
+        "mode": "element",
+        "ms": 500,
+        "selector": "#rms-receiving-input-skuID > input",
+        "type": "wait",
+        "x": 680,
+        "y": 60
+      },
+      {
+        "attr": "text",
+        "canvasId": "canvas_hqsb2w",
+        "dest": "box2",
+        "filename": "extracted.txt",
+        "id": "node_do7giv0",
+        "mode": "immediate",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div > section > div > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > div:nth-of-type(3) > div",
+        "type": "extract",
+        "waitFor": "",
+        "x": 1598,
+        "y": 45
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clearBeforeType": true,
+        "id": "node_r8n0y3a",
+        "locateBy": "selector",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div > section > div > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(2) > div:nth-of-type(1) > div > div > input",
+        "source": "box2",
+        "submitAfterType": true,
+        "type": "type",
+        "x": 2245,
+        "y": 38,
+        "zoneTargetType": "input"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_j0epce3",
+        "mode": "enabled",
+        "ms": 500,
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div > section > div > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(2) > div:nth-of-type(1) > div > div > input",
+        "type": "wait",
+        "x": 1919,
+        "y": 54
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_fm8l1bx",
+        "mode": "delay",
+        "ms": 800,
+        "selector": "#rms-receiving-input-skuID > input",
+        "type": "wait",
+        "x": 1298,
+        "y": 102
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_5mxlqf0",
+        "locateBy": "zone",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div > section > div > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(2) > div:nth-of-type(3) > div > button",
+        "type": "click",
+        "x": 359,
+        "y": 368,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "button",
+        "zoneX1": 408,
+        "zoneX2": 492,
+        "zoneY1": 864,
+        "zoneY2": 1026
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_p8z3q23",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+Q",
+        "x": 62,
+        "y": 1157
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_37u5t6r",
+        "locateBy": "view",
+        "type": "click",
+        "viewMatchMode": "equals",
+        "viewText": "N",
+        "x": 370,
+        "y": 1076,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "any",
+        "zoneX1": 1525,
+        "zoneX2": 1549,
+        "zoneY1": 116,
+        "zoneY2": 1306
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_3vch8hx",
+        "locateBy": "view",
+        "type": "click",
+        "viewMatchMode": "equals",
+        "viewText": "Confirm",
+        "x": 816,
+        "y": 1084,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "any",
+        "zoneX1": 1574,
+        "zoneX2": 1685,
+        "zoneY1": 691,
+        "zoneY2": 1168
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_hn60hr1",
+        "mode": "delay",
+        "ms": 100,
+        "type": "wait",
+        "x": 628,
+        "y": 1490.6666564941406
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "id": "node_pumxqmw",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+X",
+        "x": 60,
+        "y": 249
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "cond": "is_disabled",
+        "id": "node_110da9d",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > button",
+        "type": "if",
+        "val": "",
+        "x": 370,
+        "y": 211
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_yt4km1q",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+ARROWUP",
+        "x": 74,
+        "y": 1223
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_3tvibpz",
+        "locateBy": "view",
+        "type": "click",
+        "viewMatchMode": "equals",
+        "viewText": "Confirm Received",
+        "x": 629,
+        "y": 1153,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "button",
+        "zoneX1": 1910,
+        "zoneX2": 2540,
+        "zoneY1": 63,
+        "zoneY2": 290
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_indmd4h",
+        "mode": "delay",
+        "ms": 500,
+        "type": "wait",
+        "x": 933,
+        "y": 1189
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_3occzui",
+        "locateBy": "view",
+        "type": "click",
+        "viewMatchMode": "equals",
+        "viewText": "Confirm",
+        "x": 1524,
+        "y": 1262,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "any",
+        "zoneX1": 1253,
+        "zoneX2": 1762,
+        "zoneY1": 606,
+        "zoneY2": 850
+      },
+      {
+        "canvasId": "canvas_main",
+        "id": "node_97hapq6",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+V",
+        "x": 1124.6666870117188,
+        "y": 652
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_lrfl9lw",
+        "locateBy": "zone",
+        "type": "click",
+        "x": 1442.3333282470703,
+        "y": 649,
+        "zoneRefDPR": 0.75,
+        "zoneRefScrollX": 0,
+        "zoneRefScrollY": 0,
+        "zoneRefVH": 1330,
+        "zoneRefVW": 2560,
+        "zoneTargetType": "button",
+        "zoneX1": 446,
+        "zoneX2": 689,
+        "zoneY1": 952,
+        "zoneY2": 1059
+      },
+      {
+        "canvasId": "canvas_main",
+        "clickType": "single",
+        "coordRefAriaLabel": "",
+        "coordRefDPR": 0.75,
+        "coordRefH": 30,
+        "coordRefScrollX": 0,
+        "coordRefScrollY": 0,
+        "coordRefScrolls": [
+          {
+            "left": 0,
+            "path": [
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "top": 0
+          },
+          {
+            "left": 0,
+            "path": [
+              5,
+              0
+            ],
+            "top": 0
+          }
+        ],
+        "coordRefTag": "input",
+        "coordRefText": "57511087439_435966128532",
+        "coordRefVH": 1330,
+        "coordRefVW": 2560,
+        "coordRefW": 213,
+        "coordX": 524,
+        "coordY": 318,
+        "forceDisabled": false,
+        "id": "node_3h0np7w",
+        "locateBy": "coord",
+        "type": "click",
+        "x": 1759.3333282470703,
+        "y": 653,
+        "zoneTargetType": "input"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "is_disabled",
+        "id": "node_jr5namk",
+        "selector": "#rms-receiving-input-skuID",
+        "type": "if",
+        "val": "",
+        "x": 54,
+        "y": 289
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "is_disabled",
+        "id": "node_t3pfqyn",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div > section > div > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(2) > div:nth-of-type(3) > div > button",
+        "type": "if",
+        "val": "",
+        "x": 55,
+        "y": 537
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "continueInTargetTab": true,
+        "id": "node_gppbyqa",
+        "selector": "",
+        "source": "custom",
+        "tabAction": "browser_tab_index",
+        "tabMatchMode": "contains",
+        "tabTarget": "2",
+        "type": "tabs",
+        "x": 2222,
+        "y": 759.6666717529297
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_8lfsg9z",
+        "mode": "delay",
+        "ms": 2000,
+        "selector": "#rms-receiving-input-asnID > input",
+        "type": "wait",
+        "x": 690,
+        "y": 431.6666667461395
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clickType": "single",
+        "coordRefAriaLabel": "",
+        "coordRefDPR": 0.75,
+        "coordRefH": 30,
+        "coordRefScrollX": 0,
+        "coordRefScrollY": 0,
+        "coordRefScrolls": [
+          {
+            "left": 0,
+            "path": [
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "top": 0
+          },
+          {
+            "left": 0,
+            "path": [
+              5,
+              0
+            ],
+            "top": 0
+          }
+        ],
+        "coordRefTag": "input",
+        "coordRefText": "",
+        "coordRefVH": 1330,
+        "coordRefVW": 2560,
+        "coordRefW": 213,
+        "coordX": 528,
+        "coordY": 106,
+        "forceDisabled": false,
+        "id": "node_pzmraz1",
+        "locateBy": "coord",
+        "type": "click",
+        "x": 2882,
+        "y": 763.6666667461395,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "var_equals",
+        "id": "node_ptr8hos",
+        "selector": "total",
+        "type": "if",
+        "val": " ",
+        "varName": "tt",
+        "x": 1881,
+        "y": 801
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_4j55x06",
+        "selector": "#rms-receiving-input-asnID > input",
+        "source": "extract",
+        "type": "variable",
+        "varName": "tt",
+        "x": 990,
+        "y": 462
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_zjpi9ro",
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div > section > div > div:nth-of-type(1) > div:nth-of-type(2) > div",
+        "source": "extract",
+        "type": "variable",
+        "varName": "k1",
+        "x": 2567.6666667461395,
+        "y": 56.66667175292969
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "var_contains",
+        "id": "node_u6xlpxu",
+        "type": "if",
+        "val": "Havaianas ",
+        "varName": "k1",
+        "x": 1373,
+        "y": 435
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "var_contains",
+        "id": "node_b1sy39y",
+        "type": "if",
+        "val": "Nike ",
+        "varName": "k1",
+        "x": 1673,
+        "y": 441
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "var_contains",
+        "id": "node_bavgrjc",
+        "type": "if",
+        "val": "World Balance ",
+        "varName": "k1",
+        "x": 2035,
+        "y": 440
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_1ao51zc",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+E",
+        "x": 40,
+        "y": 1652.6666564941406
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clickType": "single",
+        "coordRefAriaLabel": "",
+        "coordRefDPR": 0.75,
+        "coordRefH": 30,
+        "coordRefScrollX": 0,
+        "coordRefScrollY": 0,
+        "coordRefScrolls": [
+          {
+            "left": 0,
+            "path": [
+              5,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "top": 0
+          },
+          {
+            "left": 0,
+            "path": [
+              5,
+              0
+            ],
+            "top": 0
+          }
+        ],
+        "coordRefTag": "input",
+        "coordRefText": "RIB15585",
+        "coordRefVH": 1330,
+        "coordRefVW": 2560,
+        "coordRefW": 213,
+        "coordX": 460,
+        "coordY": 95,
+        "forceDisabled": false,
+        "id": "node_zvi0ywv",
+        "locateBy": "coord",
+        "type": "click",
+        "x": 389,
+        "y": 1619,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "clickType": "single",
+        "forceDisabled": false,
+        "id": "node_9poz674",
+        "locateBy": "selector",
+        "selector": "#app > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > ul > div > li:nth-of-type(3) > ul > li:nth-of-type(5) > a",
+        "type": "click",
+        "x": 2551.3333740234375,
+        "y": 768.6666870117188,
+        "zoneTargetType": "any"
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "continueInTargetTab": true,
+        "id": "node_gw98od9",
+        "selector": "",
+        "source": "custom",
+        "tabAction": "browser_tab_index",
+        "tabMatchMode": "contains",
+        "tabTarget": "1",
+        "type": "tabs",
+        "x": 2850,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "continueInTargetTab": true,
+        "id": "node_g9rxjxk",
+        "selector": "",
+        "source": "custom",
+        "tabAction": "canvas_run",
+        "tabMatchMode": "contains",
+        "tabTarget": "3",
+        "type": "tabs",
+        "x": 3160,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_zq7lea4",
+        "subtype": "hotkey",
+        "type": "trigger",
+        "val": "ALT+F",
+        "x": 2336,
+        "y": 1172
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "cond": "is_disabled",
+        "id": "node_8rokfbt",
+        "maxIter": 5,
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > button",
+        "type": "while",
+        "val": "",
+        "x": 1610,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "id": "node_wkcmf5v",
+        "mode": "delay",
+        "ms": 100,
+        "type": "wait",
+        "x": 1920,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "cond": "is_disabled",
+        "id": "node_dygtzj5",
+        "maxIter": 5,
+        "selector": "#app > div:nth-of-type(1) > section > div:nth-of-type(2) > div > div > div:nth-of-type(2) > form > div:nth-of-type(12) > div > button",
+        "type": "while",
+        "val": "",
+        "x": 990,
+        "y": 60
+      },
+      {
+        "canvasId": "canvas_jnkmsa",
+        "id": "node_h92bee1",
+        "mode": "delay",
+        "ms": 100,
+        "type": "wait",
+        "x": 1268,
+        "y": 424
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_6bctzp5",
+        "mode": "delay",
+        "ms": 3000,
+        "type": "wait",
+        "x": 1865,
+        "y": 1300
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "id": "node_xuryd81",
+        "selector": "#rms-receiving-input-asnID > input",
+        "source": "extract",
+        "type": "variable",
+        "varName": "tv",
+        "x": 1074,
+        "y": 1385
+      },
+      {
+        "canvasId": "canvas_hqsb2w",
+        "cond": "var_equals",
+        "id": "node_e4p7t5l",
+        "selector": "total",
+        "type": "if",
+        "val": " ",
+        "varName": "tv",
+        "x": 1875,
+        "y": 967
+      }
+    ],
+    "variables": {
+      "get": "RIPHU0002611160541",
+      "k1": "SKU Image\nHavaianas Luna Pink Gum/Pink Gum Sandals:Pink Gum/Pink Gum,35/36",
+      "total": "",
+      "tt": "",
+      "tv": ""
+    }
+  }
+}
